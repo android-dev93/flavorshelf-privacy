@@ -1,0 +1,31 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FlavorShelf app icon">
+  <rect width="200" height="200" rx="44" fill="#1E1B2E"/>
+  <!-- Lid knob -->
+  <g transform="rotate(15.516 100 65.5)">
+    <path fill="#CCC2DC" d="M85 73 C85 58 115 58 115 73 L103 73 C103 66 97 66 97 73 Z"/>
+  </g>
+  <!-- Lid body -->
+  <g transform="rotate(-23.274 100 79.5)">
+    <path fill="#4F378B" d="M50 78 C50 75 52 73 55 73 L145 73 C148 73 150 75 150 78 L150 81 C150 84 148 86 145 86 L55 86 C52 86 50 84 50 81 Z"/>
+  </g>
+  <!-- Pot body -->
+  <g transform="rotate(15.516 100 120)">
+    <path fill="#6650A4" d="M55 90 L145 90 C145 125 135 150 100 150 C65 150 55 125 55 90 Z"/>
+  </g>
+  <!-- Bookmark tab -->
+  <g transform="rotate(-23.274 128 100.5)">
+    <path fill="#EF4444" d="M122 86 L134 86 L134 115 L128 109 L122 115 Z"/>
+  </g>
+  <!-- Recipe text line 1 -->
+  <g transform="rotate(15.516 96.5 103)">
+    <path fill="#D0BCFF" d="M75 103 C75 101.5 76.5 100 78 100 L115 100 C116.5 100 118 101.5 118 103 C118 104.5 116.5 106 115 106 L78 106 C76.5 106 75 104.5 75 103 Z"/>
+  </g>
+  <!-- Recipe text line 2 -->
+  <path fill="#D0BCFF" d="M75 115 C75 113.5 76.5 112 78 112 L108 112 C109.5 112 111 113.5 111 115 C111 116.5 109.5 118 108 118 L78 118 C76.5 118 75 116.5 75 115 Z"/>
+  <!-- Recipe text line 3 -->
+  <path fill="#D0BCFF" d="M75 127 C75 125.5 76.5 124 78 124 L98 124 C99.5 124 101 125.5 101 127 C101 128.5 99.5 130 98 130 L78 130 C76.5 130 75 128.5 75 127 Z"/>
+  <!-- Steam curl left -->
+  <path fill="none" stroke="#CCC2DC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M88 48 C88 40 94 40 94 32"/>
+  <!-- Steam curl right -->
+  <path fill="none" stroke="#CCC2DC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M112 48 C112 42 118 42 118 36"/>
+</svg>
