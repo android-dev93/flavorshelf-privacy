@@ -42,7 +42,7 @@
       <div class="container narrow">
         <h1 class="display">Privacy Policy for FlavorShelf</h1>
         <div class="meta-row">
-          <span class="chip">Effective date: December 13th, 2026</span>
+          <span class="chip">Effective date: December 20th, 2026</span>
           <span class="chip">App package: <code>com.anddev.flavorshelf</code></span>
         </div>
       </div>
@@ -64,8 +64,10 @@
             <li>When you use the recipe <strong>import</strong> feature, the content you&rsquo;re importing may be sent to our
               service and to trusted third-party services that read it and pull out the recipe details, which are then
               returned to your device. Everything else in the app works offline.</li>
-            <li>A <strong>random code</strong> for your app (not your name, and nothing that identifies you) is used to count
-              your free imports and keep the service fair. It resets if you reinstall the app.</li>
+            <li>A <strong>code for your app</strong>, made from your phone&rsquo;s app-specific ID and scrambled so it
+              can&rsquo;t be turned back into that ID, is used only to count your free imports and keep the service fair.
+              It isn&rsquo;t your name or your Google account, and reinstalling the app or clearing its data doesn&rsquo;t
+              reset it (only a factory reset of your phone does).</li>
             <li>Backups and recipes you share go only where <strong>you</strong> choose to send them.</li>
             <li>Purchases are handled by <strong>Google Play Billing</strong>; we never see or store your payment details.</li>
             <li>We do not sell your data or use it for advertising.</li>
@@ -82,8 +84,9 @@
           <li>Meal plans and planner entries.</li>
           <li>Images you save or attach to recipes.</li>
           <li>App preferences such as theme, color palette, filters, and premium status.</li>
-          <li>A random code for your app and a count of how many free imports you&rsquo;ve used (explained under
-            &ldquo;Import limits and keeping things fair&rdquo; below).</li>
+          <li>The code for your app (which is also sent with each import) and a count of how many free imports
+            you&rsquo;ve used, both explained under &ldquo;Import limits and keeping things fair&rdquo; below. If you clear
+            the App&rsquo;s data, the App makes the same code again.</li>
         </ul>
         <p>
           Because this data is local, it is removed when you uninstall the App or clear its data. We recommend backing up
@@ -126,10 +129,15 @@
         </p>
         <ul>
           <li>
-            <strong>A random code for your app.</strong> The App creates a random code for your installation and sends it
-            with each import so we can count how many free imports you&rsquo;ve used. It&rsquo;s just a random code (not
-            your name, your Google account, or anything that identifies you), it&rsquo;s never used for advertising or to
-            track you across other apps, and it resets if you reinstall the App.
+            <strong>A code for your app.</strong> The App makes a code from your phone&rsquo;s app-specific ID (an ID
+            Android gives the App on your phone) and sends it with each import so we can count how many free imports
+            you&rsquo;ve used. The ID is scrambled before it leaves your phone, so the code can&rsquo;t be turned back into
+            it, and the ID itself is never sent. The code isn&rsquo;t your name or your Google account. It&rsquo;s used only
+            to count free imports and keep the service fair, and it&rsquo;s never used for advertising or to track you
+            across other apps. Reinstalling the App or clearing its data doesn&rsquo;t reset it; only a factory reset of
+            your phone does. (If your phone doesn&rsquo;t provide this ID, the App uses a random code instead. If
+            you&rsquo;ve been using an older version of the App, it keeps the random code it already made until you clear
+            its data.)
           </li>
           <li>
             <strong>A genuine-app check from Google.</strong> Each import includes a security check from Google Play that
